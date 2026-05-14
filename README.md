@@ -1,0 +1,40 @@
+# MotorShow
+
+A car dealership website built with HTML, CSS, and JavaScript.
+
+**Live:** [kiwi64bit.github.io/MotorShow](https://kiwi64bit.github.io/MotorShow/)
+
+> Note: The site is optimized for desktop. Mobile layout is not fully supported.
+
+---
+
+## Pages
+
+**Home** — Landing page with a hero section, feature highlights, top car picks, a news preview, and customer testimonials.
+
+**Listings** — The main feature of the site. Cars are loaded dynamically from a local JSON file and can be:
+
+- Filtered by brand, model, year, and price range
+- Sorted alphabetically, by price (ascending/descending), or by year (oldest/newest first)
+- Searched by keyword
+- Displayed in sidebar layout or full-width layout
+
+**Blog** — A collection of automotive news articles displayed as cards.
+
+**About** — Overview of the dealership with key stats.
+
+**Contact** — A contact form with dealership information and an embedded Google Maps location.
+
+**Login / Sign Up** — Basic authentication forms for user accounts.
+
+---
+
+## Contributing
+
+If you find a bug, please [open an issue](https://github.com/Kiwi64bit/MotorShow/issues) on GitHub.
+
+---
+
+## License
+
+[MIT](LICENSE)

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Listings</title>
+        <link rel="stylesheet" href="../styles/global.css" />
+        <link rel="stylesheet" href="../styles/listings.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <div class="container">
+                    <a href="#" class="navbar-brand">MotorShow</a>
+
+                    <div class="navbar-nav">
+                        <ul class="nav">
+                            <a href="../index.html" class="nav-link">Home</a>
+                            <a href="./listings.html" class="nav-link">Listings</a>
+                            <a href="./blog.html" class="nav-link">Blog</a>
+                            <a href="./about.html" class="nav-link">About</a>
+                            <a href="./contact.html" class="nav-link">Contact</a>
+                        </ul>
+                    </div>
+
+                    <button id="themeToggle" class="theme-toggler"></button>
+
+                    <div class="nav-auth" id="navAuth">
+                        <a class="button primary" href="./login.html" id="loginLink">Login</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="listings-container sidebar" id="listingsContainer">
+            <div class="listings-header">
+                <h1>Listings</h1>
+
+                <div class="info-row">
+                    <div class="layout-select">
+                        <label for="layoutSelect" class="layout-label">Layout</label>
+                        <select class="layout-options select" name="layout" id="layoutSelect">
+                            <option value="sidebar" selected>Sidebar</option>
+                            <option value="full">Full</option>
+                        </select>
+                    </div>
+
+                    <div class="sorting">
+                        <label for="sortBy" class="sort-label">sort by</label>
+                        <select class="sorting-options select" name="sortBy" id="sortBy">
+                            <option value="alphabetical" selected>Alphabetical</option>
+                            <option value="priceAscending">Price (ascending)</option>
+                            <option value="priceDescending">Price (descending)</option>
+                            <option value="yearOld">Year (oldest first)</option>
+                            <option value="yearNew">Year (newest first)</option>
+                        </select>
+                    </div>
+
+                    <div class="search">
+                        <label for="searchbar" class="search-label">Search</label>
+                        <input
+                            type="text"
+                            name="search"
+                            id="searchbar"
+                            class="form-control searchbar"
+                            placeholder="Automatic" />
+                    </div>
+
+                    <div class="result-count" id="resultCount">showing 0 results</div>
+                </div>
+            </div>
+
+            <div class="listings-body">
+                <aside class="filter-container">
+                    <div class="filter">
+                        <form action="" id="filterOptions">
+                            <div class="filter-options">
+                                <div class="form-group">
+                                    <label class="form-label" for="brand">Brand</label>
+                                    <input type="text" name="brand" id="brand" class="form-control" placeholder="BMW" />
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="model">Model</label>
+                                    <input type="text" name="model" id="model" class="form-control" placeholder="C-class" />
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="year">Year</label>
+                                    <input type="text" name="year" id="year" class="form-control" placeholder="2024" />
+                                </div>
+
+                                <div class="form-group">
+                                    <label class="form-label" for="price">Price</label>
+                                    <select class="select" name="price" id="price">
+                                        <option value="0+" selected>Any</option>
+                                        <option value="0-50000">Under $50,000</option>
+                                        <option value="50000-70000">$50,000 - $70,000</option>
+                                        <option value="70000-90000">$70,000 - $90,000</option>
+                                        <option value="90000-110000">$90,000 - $110,000</option>
+                                        <option value="110000+">Over $110,000</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <button class="button primary" id="findResults">Find Results</button>
+                        </form>
+                    </div>
+                </aside>
+
+                <div class="results" id="resultsContainer">
+                    <!-- Cars will be injected via JavaScript -->
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>MotorShow</h3>
+                    <p>Drive your dreams forward — where every journey begins with power, style, and passion.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="./listings.html">Listings</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Our Brands</h4>
+                    <ul>
+                        <li>Audi</li>
+                        <li>BMW</li>
+                        <li>Mercedes</li>
+                        <li>Porsche</li>
+                    </ul>
+                </div>
+
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 MotorShow. All rights reserved.</p>
+            </div>
+        </footer>
+
+        <script src="../scripts/listings.js"></script>
+        <script src="../scripts/navAuth.js"></script>
+        <script src="../scripts/toggleTheme.js"></script>
+    </body>
+</html>
